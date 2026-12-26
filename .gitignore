@@ -47,3 +47,8 @@ htmlcov/
 # Logs
 *.log
 logs/
+
+# Private local inputs and credentials
+uploads/
+.env
+.env.*
